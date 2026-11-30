@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Joaquin Dela Cruz | My Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">WAKS<span>.</span></a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About Me</a>
+                <a href="#personal">Personal Info</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section class="home" id="home">
+
+        <div class="home-content">
+            <p class="welcome">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+            <h1>I'm Joaquin Miguel<br>
+                <span>Dela Cruz</span>
+            </h1>
+
+            <h3>BS Information Technology Student</h3>
+
+            <p class="intro">
+                I am a second-year IT student who enjoys technology,
+                cars, sports, and creativity. I like exploring new
+                things, learning useful skills, and improving myself
+                through different experiences.
+            </p>
+
+            <div class="buttons">
+                <a href="#about" class="main-btn">About Me</a>
+                <a href="#contact" class="outline-btn">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="profile">
+            <img src="images/myself.jpg" alt="Joaquin Dela Cruz">
+        </div>
+
+    </section>
+
+    <!-- About Me -->
+    <section class="section about" id="about">
+
+        <div class="heading">
+            <p>GET TO KNOW ME</p>
+            <h2>About Me</h2>
+        </div>
+
+        <div class="about-container">
+
+            <div class="about-text">
+                <h3>Who Am I?</h3>
+
+                <p>
+                    My name is Joaquin Dela Cruz, and I am currently
+                    a second-year Bachelor of Science in Information
+                    Technology student at Cavite State University -
+                    Silang Campus.
+                </p>
+
+                <p>
+                    I have different interests, especially in cars,
+                    sports, technology, and creativity. I enjoy
+                    learning new things and trying to improve my
+                    skills in different aspects of life.
+                </p>
+
+                <p>
+                    Outside of school, I enjoy attending car meets,
+                    watching car shows, and creating car montage
+                    videos. I also have some experience with basic
+                    car repairs, home repairs, and DIY projects.
+                </p>
+
+                <p>
+                    I am still learning and discovering what I can
+                    do, but I believe that practice and experience
+                    are important in improving myself. My goal is
+                    to become successful and build a better future
+                    for myself and my family.
+                </p>
+            </div>
+
+            <div class="about-details">
+
+                <div class="detail">
+                    <p>Full Name</p>
+                    <h3>Joaquin Miguel M. Dela Cruz</h3>
+                </div>
+
+                <div class="detail">
+                    <p>Course</p>
+                    <h3>BS Information Technology</h3>
+                </div>
+
+                <div class="detail">
+                    <p>Year Level</p>
+                    <h3>2nd Year College</h3>
+                </div>
+
+                <div class="detail">
+                    <p>Location</p>
+                    <h3>Philippines</h3>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Personal Information -->
+    <section class="section personal" id="personal">
+
+        <div class="heading">
+            <p>A LITTLE MORE ABOUT ME</p>
+            <h2>Personal Information</h2>
+        </div>
+
+        <div class="info-container">
+
+            <div class="info-card" onclick="openModal('basicModal')">
+                <div class="card-top">
+                    <span>👤</span>
+                    <span class="arrow">↗</span>
+                </div>
+
+                <h3>Basic Information</h3>
+                <p>Click to view my personal details and background.</p>
+            </div>
+
+            <div class="info-card" onclick="openModal('additionalModal')">
+                <div class="card-top">
+                    <span>✨</span>
+                    <span class="arrow">↗</span>
+                </div>
+
+                <h3>Additional Information</h3>
+                <p>Click to discover some random facts about me.</p>
+            </div>
+
+            <div class="info-card" onclick="openModal('dreamsModal')">
+                <div class="card-top">
+                    <span>🌟</span>
+                    <span class="arrow">↗</span>
+                </div>
+
+                <h3>My Dreams</h3>
+                <p>Click to see my future dreams and goals.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Basic Information Popup -->
+    <div class="modal" id="basicModal">
+        <div class="modal-content">
+
+            <button class="close" onclick="closeModal('basicModal')">×</button>
+
+            <p class="modal-label">GET TO KNOW ME</p>
+            <h2>Basic Information</h2>
+
+            <div class="modal-details">
+                <p><span>Full Name</span>Joaquin Miguel M. Dela Cruz</p>
+                <p><span>Nickname</span>Waks</p>
+                <p><span>Age</span>22 years old</p>
+                <p><span>Birthday</span>September 27, 2004</p>
+                <p><span>Gender</span>Male</p>
+                <p><span>Nationality</span>Filipino</p>
+                <p><span>Country</span>Philippines</p>
+                <p><span>Course</span>BS Information Technology</p>
+                <p><span>School</span>CvSU - Silang Campus</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Additional Information Popup -->
+    <div class="modal" id="additionalModal">
+        <div class="modal-content">
+
+            <button class="close" onclick="closeModal('additionalModal')">×</button>
+
+            <p class="modal-label">RANDOM FACTS</p>
+            <h2>Additional Information</h2>
+
+            <div class="fun-facts">
+                <p>🚗 Car enthusiast</p>
+                <p>🏀 Former basketball player</p>
+                <p>🍵 Matcha lover</p>
+                <p>🐶 Dog and cat lover</p>
+                <p>🚘 Honda Civic owner</p>
+                <p>🚫 Against Pax Silica</p>
+                <p>💚 The most green flag guy in Cavite</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Dreams Popup -->
+    <div class="modal" id="dreamsModal">
+        <div class="modal-content">
+
+            <button class="close" onclick="closeModal('dreamsModal')">×</button>
+
+            <p class="modal-label">MY FUTURE GOALS</p>
+            <h2>My Dreams</h2>
+
+            <div class="fun-facts">
+                <p>🏎️ Own a Nissan Skyline GT-R</p>
+                <p>💰 Become financially successful</p>
+                <p>🏡 Have a big and comfortable house</p>
+                <p>💼 Own and manage multiple businesses</p>
+                <p>❤️ Give my family a better life</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Skills -->
+    <section class="section skills" id="skills">
+
+        <div class="heading">
+            <p>WHAT I CAN DO</p>
+            <h2>My Skills</h2>
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <div class="skill-icon">🎬</div>
+                <h3>Video Editing</h3>
+                <p>
+                    I enjoy editing videos, especially car montages
+                    from car meets and car shows. I like combining
+                    clips, music, transitions, and effects to create
+                    interesting videos.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🔧</div>
+                <h3>Basic Car Mechanic</h3>
+                <p>
+                    I have basic knowledge about car maintenance
+                    and repairs. I am still learning, but I enjoy
+                    understanding how cars work and fixing simple
+                    problems.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🛠️</div>
+                <h3>Home Repairs and DIY</h3>
+                <p>
+                    I enjoy fixing things around the house and
+                    doing simple DIY projects. I like finding
+                    solutions to everyday problems.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+
+        <div class="heading">
+            <p>LET'S CONNECT</p>
+            <h2>Contact Me</h2>
+        </div>
+
+        <div class="contact-content">
+
+            <h3>Get In Touch</h3>
+
+            <p class="contact-description">
+                Thank you for visiting my portfolio! Feel free
+                to contact me or connect with me through my
+                social media accounts.
+            </p>
+
+            <div class="contact-details">
+
+                <div>
+                    <span>📧</span>
+                    <p>Email</p>
+                    <a href="mailto:YOUR_EMAIL@gmail.com">
+                        joaquinmiguel.delacruz@cvsu.edu.ph
+                    </a>
+                </div>
+
+                <div>
+                    <span>📍</span>
+                    <p>Location</p>
+                    <h4>Philippines</h4>
+                </div>
+
+                <div>
+                    <span>🌐</span>
+                    <p>Facebook</p>
+                    <a href="https://www.facebook.com/jedikean.kidz/"
+                       target="_blank">
+                        Visit my Facebook
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© <span id="year"></span> Joaquin Dela Cruz. All Rights Reserved.</p>
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+</body>
+</html>
